@@ -1,84 +1,12 @@
 <!DOCTYPE html>
-<html>
-
-<head>
-  <title>Threads Collector</title>
-  <style>
-    body {
-      width: 320px;
-      margin: 0;
-      padding: 16px;
-      font-family: "Segoe UI", Arial, sans-serif;
-      background: #f8f9fc;
-      color: #333;
-    }
-
-    h3 {
-      margin-top: 0;
-      font-size: 18px;
-      font-weight: 600;
-      color: #222;
-      text-align: center;
-    }
-
-    #collect {
-      display: block;
-      width: 100%;
-      padding: 10px;
-      background: #000;
-      border: none;
-      border-radius: 6px;
-      color: white;
-      font-size: 15px;
-      cursor: pointer;
-      transition: background 0.2s ease;
-      margin-bottom: 12px;
-      font-weight: 600;
-    }
-
-    #collect:hover {
-      background: #1fff;
-    }
-
-    textarea {
-      width: 100%;
-      height: 340px;
-      resize: vertical;
-      padding: 10px;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      font-size: 13px;
-      line-height: 1.4;
-      background: white;
-      outline: none;
-      box-sizing: border-box;
-    }
-
-    textarea:focus {
-      border-color: #0078ff;
-      box-shadow: 0 0 0 2px rgba(0, 120, 255, 0.25);
-    }
-
-    .footer {
-      margin-top: 10px;
-      text-align: center;
-      font-size: 11px;
-      color: #777;
-    }
-  </style>
-</head>
-
-<body>
-
-  <h3>Collected Posts</h3>
-
-  <button id="collect">Collect Posts</button>
-
-  <textarea id="output" placeholder="Posts will appear here..."></textarea>
-
-  <div class="footer">Threads Collector Extension</div>
-
-  <script src="popup.js"></script>
-</body>
-
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Threads Collector</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/popup/index.tsx"></script>
+  </body>
 </html>
